@@ -20,14 +20,17 @@ Hoy trabajo en un fondo de inversión, donde analizo inversiones y automatizo pr
 ### 🚀 Proyectos
 
 #### 📊 [Motor cuantitativo de portafolios](https://github.com/Alvarosv1404/Portafolio-financiero) · 🚧 en construcción
-Motor en Python que construye y evalúa portafolios de acciones del S&P 500 de principio a fin:
-- **Auditoría de datos** de mercado (huecos, valores atípicos, cobertura).
+Motor en Python que construye, evalúa y pone a prueba portafolios de acciones de principio a fin:
+- **Auditoría de datos** de mercado (huecos, valores atípicos, cobertura) y carga de precios desde yfinance o desde Excel/CSV.
 - **Series de tiempo:** ARIMA por activo con pruebas ADF/KPSS, Ljung-Box y Jarque-Bera, y **GARCH(1,1)** para la volatilidad.
 - **Optimización de Markowitz:** frontera eficiente y 5 perfiles de riesgo.
-- **Señales** de compra/venta y **simulador de inversión** con acciones enteras.
-- **API** con FastAPI, **dashboard web** en React + TypeScript y **19 pruebas automatizadas**.
+- **Riesgo:** VaR histórico y paramétrico, CVaR, máximo drawdown, Sortino y Calmar.
+- **Backtest walk-forward** frente al S&P 500 (SPY) y a una cartera de pesos iguales, con costos de transacción y sensibilidad a costos.
+- **Escenarios Monte Carlo** (bootstrap) con percentiles y probabilidad de pérdida.
+- **API** con FastAPI, **dashboard web** en React + TypeScript y **37 pruebas automatizadas** con integración continua (GitHub Actions).
+- Documenta sus limitaciones: sesgo de supervivencia y de selección del universo.
 
-`Python` `pandas` `statsmodels` `arch` `scipy` `FastAPI` `React` `TypeScript`
+`Python` `pandas` `statsmodels` `arch` `scipy` `FastAPI` `React` `TypeScript` `GitHub Actions`
 
 #### Otros proyectos
 

@@ -6,7 +6,7 @@
 
 ### 🧭 Sobre mí
 
-Estudié Economía porque buscaba un reto, y terminé enamorándome de los números. No me quedo solo en el resultado: me interesa entender **por qué** pasan las cosas y **cómo** se interpretan.
+Estudié Economía porque buscaba un reto y porque siempre me han apasionado los números. No me quedo solo en el resultado: me interesa entender **por qué** pasan las cosas y **cómo** se interpretan.
 
 La economía abarca mucho, y eso es lo que me gusta de ella. Me interesa:
 - 📈 **Finanzas y riesgos:** portafolios, valorización de empresas y medición del riesgo.

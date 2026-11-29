@@ -37,8 +37,8 @@ Motor en Python que construye, evalúa y pone a prueba portafolios de acciones d
 | Proyecto | Qué hace | Stack |
 |---|---|---|
 | 📦 [**Análisis de exportación e inversión**](https://github.com/Alvarosv1404/Export-Investment-Analyzer) · [demo](https://export-investment-analyzer-rvoj.vercel.app/) | Evalúa 15 productos agroexportadores y pesqueros del Perú (mercado, competencia, aranceles) y simula la inversión con VAN, TIR, payback, sensibilidad y Monte Carlo. | Python · FastAPI · JavaScript |
-| 🏦 [**Suscripción a depósitos a plazo**](https://github.com/Alvarosv1404/Bank-marketing-capstone) · [demo](https://bank-marketing-capstone.vercel.app/) | *Capstone 1 del ML Zoomcamp.* Modelo de clasificación que prioriza a los clientes con más probabilidad de contratar un depósito a plazo. | Python · Machine Learning · Flask |
-| 🩺 [**Predicción de riesgo de diabetes**](https://github.com/Alvarosv1404/Diabetes-risk-prediction) · [demo](https://diabetes-risk-prediction-sigma.vercel.app/) | *Proyecto midterm del ML Zoomcamp.* Estima la probabilidad de diabetes a partir de 8 mediciones clínicas, con comparación de modelos y despliegue como API. | Python · Machine Learning · Flask |
+| 🏦 [**Suscripción a depósitos a plazo**](https://github.com/Alvarosv1404/Bank-marketing-capstone) · [demo](https://bank-marketing-capstone.vercel.app/) | Modelo de clasificación que prioriza a los clientes con más probabilidad de contratar un depósito a plazo. | Python · Machine Learning · Flask |
+| 🩺 [**Predicción de riesgo de diabetes**](https://github.com/Alvarosv1404/Diabetes-risk-prediction) · [demo](https://diabetes-risk-prediction-sigma.vercel.app/) | Estima la probabilidad de diabetes a partir de 8 mediciones clínicas, con comparación de modelos y despliegue como API. | Python · Machine Learning · Flask |
 | 🤖 [**Machine Learning Zoomcamp 2026**](https://github.com/Alvarosv1404/Machine-Learning-Zoomcamp-2026) | Ejercicios del curso: regresión, clasificación, evaluación, árboles, deep learning y despliegue con Docker, serverless y Kubernetes. | Python · Docker · Kubernetes |
 
 ---
